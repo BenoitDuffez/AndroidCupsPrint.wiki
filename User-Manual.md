@@ -1,5 +1,3 @@
-# User manual
-
 1. Go to settings, Print, and click on JfCupsPrint:
 
   <img alt="Settings, Print" src="http://i.imgur.com/FIBi7vl.png" width="300" />
